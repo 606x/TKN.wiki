@@ -6,6 +6,10 @@
 ### Description: Sets your current stream
 
 # `.play`
-### Usage: <.play gmae name>
+### Usage: <.play game name>
 ### Description: Sets your currently playing game
+
+# `.crash`
+### Usage: <.crash>
+### Description: Crashes Current Call
 
