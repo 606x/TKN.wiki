@@ -13,3 +13,7 @@
 ### Usage: <.crash>
 ### Description: Crashes Current Call
 
+# `.snipe`
+### Usage: <.snipe>
+### Description: Snipes Nitro Codes
+
