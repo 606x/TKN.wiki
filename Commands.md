@@ -9,6 +9,11 @@
 ### Usage: <.play game name>
 ### Description: Sets your currently playing game
 
+# `.watch`
+### Usage: <.watch thing to watch>
+### Description: Sets your currently watching status
+
+
 # `.crash`
 ### Usage: <.crash>
 ### Description: Crashes Current Call
