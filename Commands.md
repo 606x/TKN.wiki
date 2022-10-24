@@ -1,24 +1,29 @@
 # `.help`
 ### Opens this webpage
 
-# `.stream`
+# `Discord Commands`
+## `.stream`
 ### Usage: <.stream twitchURL Stream Name>
 ### Description: Sets your current stream
 
-# `.play`
+## `.play`
 ### Usage: <.play game name>
 ### Description: Sets your currently playing game
 
-# `.watch`
+## `.watch`
 ### Usage: <.watch thing to watch>
 ### Description: Sets your currently watching status
 
 
-# `.crash`
+## `.crash`
 ### Usage: <.crash>
 ### Description: Crashes Current Call
 
-# `.snipe`
+## `.snipe`
 ### Usage: <.snipe>
 ### Description: Snipes Nitro Codes
 
+# `Roblox Commands`
+## `.refresh`
+### Usage: <.refresh cookie>
+### Description: Refreshes a roblox cookie
