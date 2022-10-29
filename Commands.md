@@ -22,8 +22,3 @@
 ## `.snipe`
 ### Usage: <.snipe>
 ### Description: Snipes Nitro Codes
-
-# `Roblox Commands`
-## `.refresh`
-### Usage: <.refresh cookie>
-### Description: Refreshes a roblox cookie
